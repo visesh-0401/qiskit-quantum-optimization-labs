@@ -1,0 +1,13 @@
+qiskit>=2.0
+qiskit-aer>=0.17
+qiskit-ibm-runtime>=0.40
+qiskit-algorithms
+qiskit-optimization
+dimod
+dwave-samplers
+dwave-networkx
+networkx>=3.0
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.8
+jupyter>=1.0
